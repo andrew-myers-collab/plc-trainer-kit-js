@@ -2,6 +2,8 @@ DRAFT. Not built or tested by an instructor. 24 V DC only. Not safety training.
 
 # plc-trainer-kit-js
 
+[![ci](https://github.com/andrew-myers-collab/plc-trainer-kit-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/plc-trainer-kit-js/actions/workflows/ci.yml)
+
 A learner who wants to practice ladder logic and structured text usually needs a lab with a controller and real I/O. The original project, `plc-trainer-kit` (Python), gives a low-cost alternative: a parts list (by class of part, no brands) and a build guide for a small 24 V DC trainer, a 10-lab open curriculum, and a scan-cycle simulator. This repository is the same tool in JavaScript (Node, no dependencies), with the same rules and the same results on the same synthetic data, so that a reader can compare the two implementations. The simulator runs a reference model of each lab against a fixed input trace, so each lab is checked without hardware. The kit uses only the 24 V DC output of a sealed plug-in adapter. It has no wiring above 24 V DC.
 
 ## Quick start
