@@ -1,0 +1,9 @@
+samples/bad/DOC003-lesson.md:1: DOC003 error: missing section(s): Concepts
+samples/bad/DOC004-lesson.md:18: DOC004 error: first line under Safety must start 'WARNING:' or 'CAUTION:'
+samples/bad/DOC005-build-guide.md:58: DOC005 error: the first step must start 'Safety:'
+samples/bad/DOC006-lesson.md:61: DOC006 error: step 4 found, step 3 expected
+samples/bad/DOC010-lesson.md:26: DOC010 error: forbidden word 'wall outlet' outside a WARNING: line
+samples/bad/DOC011-build-guide.md:78: DOC011 error: voltage 48 V is above 24 V DC
+samples/bad/DOC012-wiring-tables.md:62: DOC012 error: voltage '12 V DC' must be '24 V DC' or '0 V'
+samples/bad/DOC014/exercise.md:16: DOC014 error: outputs in exercise (Q0, Q1) differ from expected.csv (Q0, Q2)
+files=8 errors=8 warnings=0

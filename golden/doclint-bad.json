@@ -1,0 +1,63 @@
+{
+  "files": 8,
+  "errors": 8,
+  "warnings": 0,
+  "findings": [
+    {
+      "path": "samples/bad/DOC003-lesson.md",
+      "line": 1,
+      "code": "DOC003",
+      "severity": "error",
+      "message": "missing section(s): Concepts"
+    },
+    {
+      "path": "samples/bad/DOC004-lesson.md",
+      "line": 18,
+      "code": "DOC004",
+      "severity": "error",
+      "message": "first line under Safety must start 'WARNING:' or 'CAUTION:'"
+    },
+    {
+      "path": "samples/bad/DOC005-build-guide.md",
+      "line": 58,
+      "code": "DOC005",
+      "severity": "error",
+      "message": "the first step must start 'Safety:'"
+    },
+    {
+      "path": "samples/bad/DOC006-lesson.md",
+      "line": 61,
+      "code": "DOC006",
+      "severity": "error",
+      "message": "step 4 found, step 3 expected"
+    },
+    {
+      "path": "samples/bad/DOC010-lesson.md",
+      "line": 26,
+      "code": "DOC010",
+      "severity": "error",
+      "message": "forbidden word 'wall outlet' outside a WARNING: line"
+    },
+    {
+      "path": "samples/bad/DOC011-build-guide.md",
+      "line": 78,
+      "code": "DOC011",
+      "severity": "error",
+      "message": "voltage 48 V is above 24 V DC"
+    },
+    {
+      "path": "samples/bad/DOC012-wiring-tables.md",
+      "line": 62,
+      "code": "DOC012",
+      "severity": "error",
+      "message": "voltage '12 V DC' must be '24 V DC' or '0 V'"
+    },
+    {
+      "path": "samples/bad/DOC014/exercise.md",
+      "line": 16,
+      "code": "DOC014",
+      "severity": "error",
+      "message": "outputs in exercise (Q0, Q1) differ from expected.csv (Q0, Q2)"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+error: samples/bad/expected-corrupt.csv:9: expected 3 values, found 2

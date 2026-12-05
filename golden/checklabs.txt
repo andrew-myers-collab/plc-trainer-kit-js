@@ -1,0 +1,11 @@
+lab01 PASS cycles=20
+lab02 PASS cycles=16
+lab03 PASS cycles=12
+lab04 PASS cycles=20
+lab05 PASS cycles=31
+lab06 PASS cycles=40
+lab07 PASS cycles=28
+lab08 PASS cycles=20
+lab09 PASS cycles=78
+lab10 PASS cycles=79
+labs=10 pass=10 fail=0

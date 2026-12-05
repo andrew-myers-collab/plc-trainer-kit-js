@@ -1,0 +1,1 @@
+error: samples/trace/lab03-gap.csv:5: cycle 4 found, 3 expected (gap or bad order)

@@ -1,0 +1,1 @@
+first difference at cycle 5: trace ends after 5 cycles

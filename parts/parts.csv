@@ -1,0 +1,22 @@
+part_id,name,spec,qty,unit,safety_note,alt_ok
+P-001,Small PLC controller,"24 V DC supply input; 6 or more digital inputs (24 V DC, sinking or sourcing); 4 or more transistor outputs (24 V DC, 0.5 A each); IEC 61131-3 editor with ladder and structured text",1,pcs,Use the 24 V DC supply input only. Read the data sheet for the input type before you wire.,yes
+P-002,Plug-in power adapter,"24 V DC output, 1 A to 2 A, double insulated, listed by a recognized test laboratory, sealed case",1,pcs,Use the adapter as sold. Do not open it. Do not cut or rewire its input cord.,yes
+P-003,Inline fuse holder with fuse,"5 x 20 mm fast fuse, 1 A, for the 24 V DC output",1,pcs,Install the fuse in the +24 V DC line next to the adapter output.,yes
+P-004,Spare fuse,"5 x 20 mm fast fuse, 1 A",2,pcs,Replace a fuse only with the same rating.,yes
+P-005,DC barrel jack to screw terminal adapter,Matches the adapter output plug; 2 A or more,1,pcs,Check the polarity mark before you connect the supply.,yes
+P-006,Momentary push button (normally open),"22 mm panel mount, 1 NO contact, contact rated 24 V DC 1 A or more; green, red, and black caps",3,pcs,Mount the button so that its terminals are not touchable from the front.,yes
+P-007,Two-position selector switch,"22 mm panel mount, 1 NO contact, contact rated 24 V DC 1 A or more",1,pcs,Mount the switch so that its terminals are not touchable from the front.,yes
+P-008,Miniature toggle switch,"1 pole, 2 position, contact rated 24 V DC 1 A or more",2,pcs,These switches act as level switches in lab10. They are not real level sensors.,yes
+P-009,Indicator lamp green,"22 mm, LED, 24 V DC, 20 mA or less",1,pcs,Use a 24 V DC lamp only. Do not use a lamp that needs a series resistor unless the kit gives one.,yes
+P-010,Indicator lamp red,"22 mm, LED, 24 V DC, 20 mA or less",1,pcs,Use a 24 V DC lamp only.,yes
+P-011,Indicator lamp yellow,"22 mm, LED, 24 V DC, 20 mA or less",1,pcs,Use a 24 V DC lamp only.,yes
+P-012,Small DC fan,"24 V DC, 0.2 A or less, 40 mm to 60 mm, with finger guard",1,pcs,Install the finger guard before the first power-on. Keep fingers and hair away from the blades.,yes
+P-013,Flyback diode,"General-purpose rectifier diode, 1 A, axial",2,pcs,Install the diode across the fan terminals with the band to +24 V DC.,yes
+P-014,Pluggable or screw terminal block strip,"12 positions, for 0.5 mm2 to 1.5 mm2 wire",2,pcs,Label each terminal before you wire it.,yes
+P-015,Hookup wire,"0.5 mm2 stranded, insulated; red for +24 V DC, blue for 0 V, one other color for signals",10,m,Use red for +24 V DC and blue for 0 V every time.,yes
+P-016,Wire ferrules and crimp tool,Ferrules for 0.5 mm2 wire,1,set,Crimp a ferrule on each stranded wire end that goes into a screw terminal.,yes
+P-017,Top-hat rail,"35 mm, 300 mm long",1,pcs,Deburr the cut ends before you handle them.,yes
+P-018,Base board,"Non-conductive panel, approximately 300 mm x 400 mm, with rubber feet",1,pcs,Use a non-conductive board. Do not use a metal plate.,yes
+P-019,Push button enclosure,"Non-conductive box with 22 mm holes for 4 buttons or lamps",2,pcs,Close the box before you apply power.,yes
+P-020,Digital multimeter,"DC voltage, DC current up to 2 A, continuity",1,pcs,Set the meter to the correct function before you touch a terminal.,yes
+P-021,Cable ties and mounting screws,Assorted small sizes,1,set,Do not over-tighten a cable tie on a wire.,yes
